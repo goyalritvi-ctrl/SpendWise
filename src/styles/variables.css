@@ -1,0 +1,30 @@
+:root {
+  --bg-main: #f5f7fb;
+  --bg-card: #ffffff;
+
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+
+  --primary: #4f46e5;
+  --primary-light: #6366f1;
+
+  --green: #22c55e;
+  --red: #ef4444;
+  --yellow: #f59e0b;
+
+  --border: #e2e8f0;
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  --radius: 18px;
+}
+
+[data-theme="dark"] {
+  --bg-main: #0f172a;
+  --bg-card: #1e293b;
+
+  --text-primary: #ffffff;
+  --text-secondary: #cbd5e1;
+
+  --border: #334155;
+}

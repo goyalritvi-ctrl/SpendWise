@@ -1,0 +1,51 @@
+.add-transaction {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto 0;
+}
+
+.add-btn {
+  background: var(--blue);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.transaction-form {
+  margin-top: 15px;
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.transaction-form input,
+.transaction-form select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-main);
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.submit-btn {
+  grid-column: span 4;
+  background: var(--purple);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .transaction-form { grid-template-columns: 1fr; }
+  .submit-btn { grid-column: span 1; }
+}
